@@ -3,6 +3,7 @@
 - Initial NothingOS port
 - BakaSu included in kernel
 - November Security Patch
+- Firmware included
 - Initial Nothing Camera Adaption
 - Initial Nothing charging features adaption (charge limit, battery health)
 - Additional Features added in Settings.
